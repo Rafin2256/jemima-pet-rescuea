@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Barnaby the Badger",
+    "species": "Badger",
+    "description": "Rescued from a roadside, Barnaby is now fully recovered but loves his naps.",
+    "image": "/images/badger.jpg",
+    "status": "Resident"
+  },
+  {
+    "id": 2,
+    "name": "Hazel the Hedgehog",
+    "species": "Hedgehog",
+    "description": "Hazel came to us underweight. She is now healthy and preparing for release.",
+    "image": "/images/hedgehog.jpg",
+    "status": "Rehabilitation"
+  },
+  {
+    "id": 3,
+    "name": "Rusty the Red Fox",
+    "species": "Red Fox",
+    "description": "A playful fox who loves climbing the structures in his enclosure.",
+    "image": "/images/fox.jpg",
+    "status": "Resident"
+  }
+]

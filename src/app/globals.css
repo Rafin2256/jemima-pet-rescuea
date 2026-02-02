@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fdfbf7; 
+  --foreground: #1c1917; 
+  
+  /* Custom Brand Colors for Jemima Pet Rescue */
+  --jemima-green: #2e7d32; 
+  --jemima-light-green: #e8f5e9;
+  --jemima-accent: #d84315; 
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+    --jemima-green: #4caf50; 
+    --jemima-light-green: #1a2e1a;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Custom Components Layer */
+@layer components {
+  .btn-primary {
+    @apply bg-[var(--jemima-green)] text-white font-bold py-2 px-4 rounded hover:opacity-90 transition-opacity;
+  }
+  
+  .card {
+    @apply border border-gray-200 rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow bg-white dark:bg-gray-800 dark:border-gray-700;
+  }
+}
